@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Windows Laptop Shortcut Keys Quiz</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="quiz-shell">
+      <section class="quiz-card" aria-live="polite">
+        <header class="quiz-header">
+          <div class="brand">
+            <span class="brand-mark" aria-hidden="true">K</span>
+            <span>Shortcut Challenge</span>
+          </div>
+          <div class="progress-copy">
+            <span id="questionNumber">Question 1 of 20</span>
+            <span id="scoreLive">Score: 0</span>
+          </div>
+        </header>
+
+        <div class="progress-track" aria-label="Quiz progress">
+          <div class="progress-bar" id="progressBar"></div>
+        </div>
+
+        <div id="quizView">
+          <div class="question-wrap">
+            <p class="topic-pill" id="topic">Windows Laptop Shortcuts · Medium</p>
+            <h1 id="questionText"></h1>
+          </div>
+          <div class="answers" id="answers"></div>
+          <p class="answer-feedback" id="answerFeedback" role="status" aria-live="polite"></p>
+          <button class="next-button" id="nextButton" type="button" disabled>
+            Next question
+            <span aria-hidden="true">→</span>
+          </button>
+        </div>
+
+        <div id="resultView" class="result-view" hidden>
+          <div class="result-icon" aria-hidden="true" id="resultIcon">★</div>
+          <p class="result-kicker">Quiz complete</p>
+          <h1 id="resultTitle">Nice work!</h1>
+          <p class="result-score"><strong id="finalScore">0</strong> / <span id="resultTotal">20</span></p>
+          <p class="result-message" id="resultMessage"></p>
+          <button class="restart-button" id="restartButton" type="button">
+            Try again
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
